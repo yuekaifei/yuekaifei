@@ -1,0 +1,21 @@
+# Keil MDK
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/RTE/
+*.crf
+*.o
+*.d
+*.axf
+*.htm
+*.lnp
+*.lst
+*.map
+*.dep
+*.build_log.htm
+
+# Editor
+.vscode/
+*.swp
+*~
